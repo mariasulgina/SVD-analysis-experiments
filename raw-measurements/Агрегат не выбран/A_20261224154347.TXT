@@ -1,0 +1,22 @@
+Тип:Дамп
+Режим:Реальный
+Зап.:Свободный
+К. ус..:Авто
+Ед.:м/с²
+Пред.:Пик
+Длина:1024K
+Fmin:10
+Fmax:20000
+B:
+ID_A:0
+Base:\SD-Card\Bases\onyx.sdf
+Train:Агрегат не выбран
+Unit:
+Point:
+Measurement:СУС
+Maintance: 
+Status:
+Status_A:
+Status_B:
+CL_A:8473
+CL_B:6650
